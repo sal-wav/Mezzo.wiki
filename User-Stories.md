@@ -1,3 +1,19 @@
+# Register
+## As an anonymous user, I want to be able to register, so I can see all of the site's content.
+- Will the user enter a username or an email address to register?
+  - user will log in via email and password
+- Will we confirm their password during register?
+  - yes.
+- What routes should we use for register?
+  - GET/POST /register
+  - register.pug
+- Where should the user be redirected after register?
+  - Home
+- What happens if the user with the username or email already exists?
+  - Error "User already exists"
+- What happens if the user enters the wrong password confirmation?
+  - Error passwords do not match
+## Acceptance Criteria - register
 - **Given** that I'm a user who has not signed up yet and
 
   - **When** I'm on the /register route
