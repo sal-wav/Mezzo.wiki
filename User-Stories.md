@@ -5,8 +5,6 @@
   - **Then** there will be a register form with an email, username, and password field, a confirm password field, and a "register" button to submit the form.
 
 - **When** I try to fill out the form with an email or username that already exists with a valid password and press Enter or press the "register" button
-
-@@ -66,12 +66,297 @@
     - Display the message Invalid Login
 - Should logging in use session-based or use token-based authentication?
     - We will use session-based authorization
@@ -31,7 +29,7 @@
 - **When** I submit the form and the provided password is incorrect
   - **Then** there is a message displayed that says "Password is incorrect"
 
-- **Given** I have sucessfully logged in
+- **Given** I have successfully logged in
   - **Then** the server will keep me logged in via a session
 
 
@@ -89,7 +87,7 @@
   - **Then** I will be redirected to the form to create one
 - **When** I submit the form and some of the fields are incomplete
   - **Then** I will see an alert telling me that the form is not completed.
-- **When** I complete and sucessfully submit the form
+- **When** I complete and successfully submit the form
   - **Then** I will be redirected to that story's page "/title"
 - **Given** that I am a logged out user
   - **Then** I should not see the "Create Story" button.
@@ -112,7 +110,7 @@
 
 ## Acceptance Criteria - Search for a Story
 - **Given** that I am browsing the homepage
-  - **When** I type in the searchbar and submit
+  - **When** I type in the search bar and submit
   - **Then** I am either redirected to a results page, or the story not found page
 - **When** I key down in the search bar
   - **Then** a suggestion will be prompted for me to select
@@ -166,7 +164,7 @@
   - A message will ask them if they are sure
 - Will anybody besides the author be able to see the button?
   - No
-- After they sucessfully delete the story where are they redirected?
+- After they successfully delete the story where are they redirected?
   - A page that says their story was successfully deleted
   - /story-deleted
 - Are all associated likes and comments deleted?
@@ -178,7 +176,7 @@
   - **Then** I will see a pop-up prompting me to re-enter my password, and asking me if I am sure this is what I want to do
 - **When** I enter an incorrect password
   - **Then** the pop-up will show an error, and "Please enter the correct password!"
-- **When** I sucessfully delete my story
+- **When** I successfully delete my story
   - **Then** I am redirected to the /story-deleted page
   - **Then** all of the comments and likes are also deleted
 - **When** I click on a story that is not my own
@@ -194,7 +192,7 @@
 - What benefits does following a user offer?
   - Their stories are listed in your feed, as well as the trending
 - How can I unfollow an author?
-  - I reclick either follow button
+  - I re-click either follow button
 - What happens if I try to follow someone while not logged in?
   - I see a pop up telling me to sign up or log in.
 - Will the be a visual change in the follow button once I follow a user?
@@ -217,7 +215,7 @@
 ### As a logged in user, I want to be able to post a comment to a story, so I can express my thoughts on the story.
 - How will a user post a comment?
   - /story
-  - textarea at the bottom of the story
+  - text area at the bottom of the story
 - Should guests be allowed to comment
   - Absolutely not
 - Who can comment?
@@ -235,7 +233,7 @@
 
 ## Acceptance Criteria - Create a Comment
 - **Given** that I am a logged in user
-  - **When** I write a comment in the textarea and click submit
+  - **When** I write a comment in the text area and click submit
   - **Then** I will see my comment below the story
   - **Then** I will also see my picture with the comment
 - **When** I try to post an empty comment, or one with more than 500 characters
@@ -256,7 +254,7 @@
   - No
 ## Acceptance Criteria - Edit a Comment
 - **Given** that I am a logged in user
-  - **When** I edit my comment in the textarea and click submit
+  - **When** I edit my comment in the text area and click submit
   - **Then** I will see my comment below the story
   - **Then** I will also see my picture with the comment
 - **When** I try to post an empty comment, or one with more than 500 characters
